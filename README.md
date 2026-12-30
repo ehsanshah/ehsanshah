@@ -1,10 +1,10 @@
 # Ehsan ShahBakhti
 
-**Product Manager | Technology Entrepreneur | Software Engineer | Business Leader**
+**AI Product Manager | Technology Entrepreneur | Software Engineer | Business Leader**
 
 ## About Me
 
-I am a Product Manager, technology entrepreneur, software engineer, and business leader with over 25 years of software development experience.
+I am an AI Product Manager, technology entrepreneur, software engineer, and business leader with over 25 years of software development experience.
 
 Since 2026, I have been building a startup in the Marketing Technology (MarTech) sector, combining my background in software engineering, business management, product management, and entrepreneurship.
 
